@@ -13,6 +13,17 @@
     })(window,document,'script','dataLayer','GTM-WTVNWG29');</script>
     <!-- End Google Tag Manager -->
 
+    <!-- Google Ads Conversion Tracking (For WhatsApp Button) -->
+    <script>
+        function trackWhatsApp() {
+            gtag('event', 'conversion', {
+                'send_to': 'AW-18629586612/EVM3CLr25MsdELTdo7NF',
+                'value': 1.0,
+                'currency': 'INR'
+            });
+        }
+    </script>
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
@@ -166,9 +177,9 @@
         <p>Looking for the best home tutor or online classes for your child?</p>
         <p>Pre-Nursery to Class 12 | Experienced & Verified Teachers</p>
         
-        <!-- NEW WHATSAPP BUTTON -->
+        <!-- WHATSAPP BUTTON WITH TRACKING -->
         <div style="margin-top: 30px;">
-            <a href="https://wa.me/918447657352?text=Hi%2C%20mujhe%20apne%20bachon%20ke%20liye%20home%20tutor%20chahiye" target="_blank">
+            <a href="https://wa.me/918447657352?text=Hi%2C%20mujhe%20apne%20bachon%20ke%20liye%20home%20tutor%20chahiye" target="_blank" onclick="trackWhatsApp();">
                 <button class="btn-login" style="background: #25D366; padding: 15px 40px; font-size: 18px; margin: 0 auto; display: flex; justify-content: center;">
                     <i class="fab fa-whatsapp"></i> Book Free Demo Class
                 </button>
@@ -218,7 +229,7 @@
                 <h3>Contact Us</h3>
                 <p><i class="fas fa-map-marker-alt"></i> Delhi NCR, India</p>
                 <p><i class="fas fa-envelope"></i> info@brilliantmind.com</p>
-                <a href="https://wa.me/918447657352" target="_blank" class="wa-btn">
+                <a href="https://wa.me/918447657352" target="_blank" class="wa-btn" onclick="trackWhatsApp();">
                     <i class="fab fa-whatsapp"></i> Chat with us
                 </a>
             </div>
